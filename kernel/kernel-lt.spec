@@ -10,7 +10,7 @@
 
 Name: kernel-lt
 Summary: Linux longterm kernel %{version} for el7
-Version: 6.12.122
+Version: 6.12.123
 Release: 1%{?dist}
 License: GPLv2
 URL: https://www.kernel.org
